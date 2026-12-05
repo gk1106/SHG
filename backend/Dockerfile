@@ -1,5 +1,5 @@
 # Build the JAR with Java 17 `mvnw clean verify` before building this image.
-FROM eclipse-temurin:17-jre-jammy@sha256:c6a5dd70fb24f4e07ef88cbda8efb613a5a649a1af071a41de8eaabd1ee6b5da
+FROM eclipse-temurin:17-jre-jammy@sha256:fd8fcfc0a08450cb9989b780d5c2d4e62d10d94bb7a0624e41d5431dc09fbaf9
 WORKDIR /opt/shg
 RUN mkdir -p /var/lib/shg/evidence && chown 10001:10001 /var/lib/shg/evidence && chmod 0700 /var/lib/shg/evidence
 COPY --chown=10001:10001 target/shg-backend-*.jar app.jar
